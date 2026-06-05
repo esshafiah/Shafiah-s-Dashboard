@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shafiah Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div class="login-page" id="loginPage">
+
+    <div class="login-box">
+
+        <div class="login-left">
+            <h1>Welcome Back 💖</h1>
+            <p>Login to continue</p>
+        </div>
+
+        <div class="login-right">
+
+            <h2>Student Login</h2>
+
+            <input type="text"
+            id="username"
+            placeholder="Username">
+
+            <input type="password"
+            id="password"
+            placeholder="Password">
+
+            <button onclick="login()">
+                Login
+            </button>
+
+            <p id="error"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- DASHBOARD -->
+
+<div class="dashboard" id="dashboardPage">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h2>💖 Dashboard</h2>
+
+        <ul>
+
+            <li onclick="showSection('homeSection')">
+                🏠 Home
+            </li>
+
+            <li onclick="showSection('profileSection')">
+                👤 Profile
+            </li>
+
+            <li onclick="showSection('collegeSection')">
+                🎓 College
+            </li>
+
+            <li onclick="showSection('subjectsSection')">
+                📚 Subjects
+            </li>
+
+            <li onclick="showSection('languageSection')">
+                🌍 Languages
+            </li>
+
+        </ul>
+
+        <button class="logout-btn"
+        onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+    <!-- MAIN -->
+
+    <div class="main-content">
+
+        <div class="top-bar">
+
+            <div>
+
+                <h1>
+                    Good Morning 🌸
+                </h1>
+
+                <p>
+                    Welcome to my student dashboard
+                </p>
+
+            </div>
+
+            <button id="themeToggle">
+                🌙 Dark Mode
+            </button>
+
+        </div>
+
+        <!-- HOME SECTION -->
+
+        <div id="homeSection"
+        class="section active-section">
+
+            <!-- TIME -->
+
+            <div class="time-card">
+
+                <h2>⏰ Time & Date</h2>
+
+                <h1 id="clock"></h1>
+
+                <p id="date"></p>
+
+            </div>
+
+            <!-- PROFILE -->
+
+            <div class="profile-card">
+
+                <img src="profile.jpeg">
+
+                <div>
+
+                    <h2>SHAFIAH E.S</h2>
+
+                    <p>
+                        B.Sc Computer Science
+                    </p>
+
+                    <p>
+                        TAW College For Women
+                    </p>
+
+                    <p>
+                        Roll No: 03
+                    </p>
+
+                    <p>
+                        Semester: 5th
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- CARDS -->
+
+            <div class="card-grid">
+
+                <div class="card">
+                    <h3>Attendance</h3>
+                    <h1>100%</h1>
+                </div>
+
+                <div class="card">
+                    <h3>CGPA</h3>
+                    <h1>8.0</h1>
+                </div>
+
+                <div class="card">
+                    <h3>Subjects</h3>
+                    <h1>7</h1>
+                </div>
+
+                <div class="card">
+                    <h3>Semester</h3>
+                    <h1>5th</h1>
+                </div>
+
+            </div>
+
+            <!-- LANGUAGES -->
+
+            <div class="info-box">
+
+                <h2>🌍 Languages Known</h2>
+
+                <div class="tags">
+
+                    <span>Japanese</span>
+                    <span>English</span>
+                    <span>Tamil</span>
+                    <span>Urdu</span>
+                    
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PROFILE SECTION -->
+
+        <div id="profileSection"
+        class="section">
+
+            <div class="big-profile">
+
+                <img src="profile.jpeg">
+
+                <h1>SHAFIAH E.S</h1>
+
+                <p>
+                    B.Sc Computer Science
+                </p>
+
+            </div>
+
+            <div class="info-box">
+
+                <h2>👤 Profile Details</h2>
+
+                <p><b>Name:</b> SHAFIAH E.S</p>
+                <p><b>Roll No:</b> 03</p>
+                <p><b>Email:</b> esshafiah@gmail.com</p>
+                <p><b>Phone:</b> 9345256398</p>
+                <p><b>DOB:</b> 25-07-2006</p>
+                <p><b>City:</b> Chennai</p>
+                <p><b>Skills:</b> HTML, CSS</p>
+                <p><b>Hobbies:</b> Watching Anime, Learning Languages</p>
+                <p><b>Career Goal:</b> Software Engineer</p>
+
+            </div>
+
+        </div>
+
+        <!-- COLLEGE -->
+
+        <div id="collegeSection"
+        class="section">
+
+            <div class="info-box">
+
+                <h2>🎓 College Details</h2>
+
+                <p><b>College:</b> TAW College For Women</p>
+
+                <p><b>Department:</b>
+                B.Sc Computer Science</p>
+
+                <p><b>Year:</b> 3rd Year</p>
+
+                <p><b>Semester:</b>
+                5th Semester</p>
+
+                <p><b>Campus:</b>
+                College Campus</p>
+
+            </div>
+
+        </div>
+
+        <!-- SUBJECTS -->
+
+        <div id="subjectsSection"
+        class="section">
+
+            <h2>📚 Subjects learned</h2>
+
+            <div class="card-grid">
+
+                <div class="card">
+                    Database Management System
+                </div>
+
+                <div class="card">
+                    Artificial Intelligence
+                </div>
+
+                <div class="card">
+                    Python
+                </div>
+           
+                 <div class="card">
+                    C++
+                </div>
+                 <div class="card">
+                    Java
+                </div>
+                 <div class="card">
+                     Web Development
+                </div>
+                 <div class="card">
+                    Data Structure and Algorithm
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- LANGUAGES PAGE -->
+
+        <div id="languageSection"
+        class="section">
+
+            <div class="info-box">
+
+                <h2>🌍 Languages Known</h2>
+
+                <div class="tags">
+
+                    <span>Japanese</span>
+                    <span>English</span>
+                    <span>Tamil</span>
+                    <span>Urdu</span>
+                    
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
